@@ -1,0 +1,882 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1b0393f0-a283-4151-b633-2e623a669054" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Go File" />
+      </list>
+    </option>
+  </component>
+  <component name="GOROOT" url="file:///usr/local/go" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3ENLluDNcIgafwMC2HS57pQb3Q9" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultGoTemplateProperty": "Go File",
+    "Go Build.go build CH10_LN10_organizingByFirstLetter.executor": "Run",
+    "Go Build.go build CH10_LN11_distinctWords.executor": "Run",
+    "Go Build.go build CH10_LN1_contactInfoUsingMap.executor": "Run",
+    "Go Build.go build CH10_LN2_privacyRegulations.executor": "Run",
+    "Go Build.go build CH10_LN4_missignNames.executor": "Run",
+    "Go Build.go build CH11_LN11_updateBalance.executor": "Run",
+    "Go Build.go build CH11_LN1_fixBugMessage.executor": "Run",
+    "Go Build.go build CH11_LN2_replacingInstances.executor": "Run",
+    "Go Build.go build CH11_LN3_fieldsByReference.executor": "Run",
+    "Go Build.go build CH11_LN6_nilPointers.executor": "Run",
+    "Go Build.go build CH11_LN8_pointerReceiver.executor": "Run",
+    "Go Build.go build CH12_LN15_remotePackagesDateTest.executor": "Run",
+    "Go Build.go build CH9_LN10_individualMessageCost.executor": "Run",
+    "Go Build.go build CH9_LN11_dayCosts.executor": "Run",
+    "Go Build.go build CH9_LN12_badWordsIndex.executor": "Run",
+    "Go Build.go build CH9_LN13_matrix.executor": "Run",
+    "Go Build.go build CH9_LN17_messageFilter.executor": "Run",
+    "Go Build.go build CH9_LN18_passwordStrength.executor": "Run",
+    "Go Build.go build CH9_LN6_apiGettingSlow.executor": "Run",
+    "Go Build.go build CH_9_LN2_getMessageWithRetriesForPlan.executor": "Run",
+    "Go Build.go build github.com/lorenaneiva/CH12_LN10_helloGo.executor": "Run",
+    "Go Build.go build main.go (1).executor": "Run",
+    "Go Build.go build main.go (2).executor": "Run",
+    "Go Build.go build main.go (3).executor": "Run",
+    "Go Build.go build main.go (4).executor": "Run",
+    "Go Build.go build main.go (5).executor": "Run",
+    "Go Build.go build main.go.executor": "Run",
+    "Go Build.go build messageFormatter_CH7_LN16.executor": "Run",
+    "Go Build.go build nmain.go.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.GoLinterPluginOnboardingV2": "true",
+    "RunOnceActivity.GoLinterPluginStorageMigration": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.go.analysis.ui.options.defaults": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.go.modules.go.list.on.any.changes.was.set": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "go.sdk.automatically.set": "true",
+    "last_opened_file_path": "/home/lorenaneiva/Programming/golang/go-activities/extra-activities",
+    "nodejs_package_manager_path": "npm",
+    "run.configurations.included.in.services": "true",
+    "service.view.auto.scroll.to.source": "true",
+    "settings.editor.selected.configurable": "preferences.editor"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="GoApplicationRunConfiguration" />
+      </set>
+    </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="GoApplicationRunConfiguration">
+          <value>
+            <map>
+              <entry key="go build CH10_LN10_organizingByFirstLetter" value="STOPPED" />
+              <entry key="go build CH10_LN11_distinctWords" value="STOPPED" />
+              <entry key="go build CH10_LN1_contactInfoUsingMap" value="STOPPED" />
+              <entry key="go build CH10_LN2_privacyRegulations" value="STOPPED" />
+              <entry key="go build CH10_LN4_missignNames" value="STOPPED" />
+              <entry key="go build CH11_LN11_updateBalance" value="STOPPED" />
+              <entry key="go build CH11_LN1_fixBugMessage" value="STOPPED" />
+              <entry key="go build CH11_LN2_replacingInstances" value="STOPPED" />
+              <entry key="go build CH11_LN3_fieldsByReference" value="STOPPED" />
+              <entry key="go build CH11_LN6_nilPointers" value="FAILED" />
+              <entry key="go build CH11_LN8_pointerReceiver" value="STOPPED" />
+              <entry key="go build CH12_LN15_remotePackagesDateTest" value="STOPPED" />
+              <entry key="go build CH9_LN10_individualMessageCost" value="STOPPED" />
+              <entry key="go build CH9_LN11_dayCosts" value="STOPPED" />
+              <entry key="go build CH9_LN12_badWordsIndex" value="STOPPED" />
+              <entry key="go build CH9_LN13_matrix" value="STOPPED" />
+              <entry key="go build CH9_LN17_messageFilter" value="STOPPED" />
+              <entry key="go build CH9_LN18_passwordStrength" value="FAILED" />
+              <entry key="go build CH9_LN6_apiGettingSlow" value="STOPPED" />
+              <entry key="go build CH_9_LN2_getMessageWithRetriesForPlan" value="STOPPED" />
+              <entry key="go build github.com/lorenaneiva/CH12_LN10_helloGo" value="STOPPED" />
+              <entry key="go build main.go" value="STOPPED" />
+              <entry key="go build main.go (1)" value="STOPPED" />
+              <entry key="go build main.go (2)" value="STOPPED" />
+              <entry key="go build main.go (3)" value="FAILED" />
+              <entry key="go build main.go (5)" value="STOPPED" />
+              <entry key="go build messageFormatter_CH7_LN16" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Go Build.go build main.go (5)">
+    <configuration name="go build CH10_LN10_organizingByFirstLetter" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH10_LN10_organizingByFirstLetter" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH10_LN10_organizingByFirstLetter" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH10_LN10_organizingByFirstLetter" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH10_LN10_organizingByFirstLetter/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH10_LN10_organizingByFirstLetter" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH10_LN10_organizingByFirstLetter" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH10_LN11_distinctWords" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH10_LN11_distinctWords" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH10_LN11_distinctWords" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH10_LN11_distinctWords" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH10_LN11_distinctWords/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH10_LN11_distinctWords" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH10_LN11_distinctWords" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH10_LN1_contactInfoUsingMap" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH10_LN1_contactInfoUsingMap" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH10_LN1_contactInfoUsingMap" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH10_LN1_contactInfoUsingMap" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH10_LN1_contactInfoUsingMap/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH10_LN1_contactInfoUsingMap" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH10_LN1_contactInfoUsingMap" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH10_LN2_privacyRegulations" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH10_LN2_privacyRegulations" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH10_LN2_privacyRegulations" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH10_LN2_privacyRegulations" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH10_LN2_privacyRegulations/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH10_LN2_privacyRegulations" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH10_LN2_privacyRegulations" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH10_LN4_missignNames" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH10_LN4_missignNames" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH10_LN4_missignNames" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH10_LN4_missignNames" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH10_LN4_missignNames/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH10_LN4_missignNames" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH10_LN4_missignNames" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN11_updateBalance" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH11_LN11_updateBalance" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH11_LN11_updateBalance" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH11_LN11_updateBalance" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN11_updateBalance/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH11_LN11_updateBalance" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH11_LN11_updateBalance" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN1_fixBugMessage" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH11_LN1_fixBugMessage" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH11_LN1_fixBugMessage" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH11_LN1_fixBugMessage" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN1_fixBugMessage/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH11_LN1_fixBugMessage" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH11_LN1_fixBugMessage" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN2_replacingInstances" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH11_LN2_replacingInstances" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH11_LN2_replacingInstances" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH11_LN2_replacingInstances" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN2_replacingInstances/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH11_LN2_replacingInstances" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH11_LN2_replacingInstances" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN3_fieldsByReference" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH11_LN3_fieldsByReference" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH11_LN3_fieldsByReference" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH11_LN3_fieldsByReference" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN3_fieldsByReference/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH11_LN3_fieldsByReference" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH11_LN3_fieldsByReference" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN6_nilPointers" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH11_LN6_nilPointers" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH11_LN6_nilPointers" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH11_LN6_nilPointers" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN6_nilPointers/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH11_LN6_nilPointers" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH11_LN6_nilPointers" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN8_pointerReceiver" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH11_LN8_pointerReceiver" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH11_LN8_pointerReceiver" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH11_LN8_pointerReceiver" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH11_LN8_pointerReceiver/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH11_LN8_pointerReceiver" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH11_LN8_pointerReceiver" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH12_LN15_remotePackagesDateTest" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH12_LN15_remotePackagesDateTest" />
+      <kind value="PACKAGE" />
+      <package value="github.com/lorenaneiva/go-activities/CH12_LN15_remotePackageDateTest" />
+      <directory value="$PROJECT_DIR$" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH12_LN15_remotePackagesDateTest" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN11_pingPong/ (1)" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH13_LN11_pingPong" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH13_LN11_pingPong" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN11_pingPong/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH13_LN11_pingPong" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH13_LN11_pingPong" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN1_concurrencyEmails/ (1)" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH13_LN1_concurrencyEmails" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH13_LN1_concurrencyEmails" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN1_concurrencyEmails/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH13_LN1_concurrencyEmails" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH13_LN1_concurrencyEmails" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN2_deadlockChannels/ (1)" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH13_LN2_deadlockChannels" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH13_LN2_deadlockChannels" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN2_deadlockChannels/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH13_LN2_deadlockChannels" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH13_LN2_deadlockChannels" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN3_waitingForDB/ (1)" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH13_LN3_waitingForDB" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH13_LN3_waitingForDB" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN3_waitingForDB/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH13_LN3_waitingForDB" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH13_LN3_waitingForDB" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN4_emailInBatches/ (1)" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH13_LN4_emailInBatches" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH13_LN4_emailInBatches" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN4_emailInBatches/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH13_LN4_emailInBatches" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH13_LN4_emailInBatches" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN5_countingReports/ (1)" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH13_LN5_countingReports" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH13_LN5_countingReports" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN5_countingReports/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH13_LN5_countingReports" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH13_LN5_countingReports" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN6_fibonacciSequence/ (1)" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH13_LN6_fibonacciSequence" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH13_LN6_fibonacciSequence" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN6_fibonacciSequence/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH13_LN6_fibonacciSequence" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH13_LN6_fibonacciSequence" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN7_logOfMessages/ (1)" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH13_LN7_logOfMessages" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH13_LN7_logOfMessages" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN7_logOfMessages/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH13_LN7_logOfMessages" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH13_LN7_logOfMessages" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_LN8_snapshotsBackups/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH13_LN8_snapshotsBackups" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH13_LN8_snapshotsBackups" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH13_logOfMessages/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH13_logOfMessages" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH13_logOfMessages" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH7_LN16_messageFormatter/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH7_LN16_messageFormatter" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH7_LN16_messageFormatter" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH7_LN17_processNotifications/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH7_LN17_processNotifications" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH7_LN17_processNotifications" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH8_LN4_fizzbuzz/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH8_LN4_fizzbuzz" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH8_LN4_fizzbuzz" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH8_LN5_isPrime/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH8_LN5_isPrime" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH8_LN5_isPrime" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH8_LN6_connections/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH8_LN6_connections" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH8_LN6_connections" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN10_individualMessageCost" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH9_LN10_individualMessageCost" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH9_LN10_individualMessageCost" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH9_LN10_individualMessageCost" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN10_individualMessageCost/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH9_LN10_individualMessageCost" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH9_LN10_individualMessageCost" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN11_dayCosts" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH9_LN11_dayCosts" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH9_LN11_dayCosts" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH9_LN11_dayCosts" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN11_dayCosts/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH9_LN11_dayCosts" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH9_LN11_dayCosts" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN12_badWordsIndex" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH9_LN12_badWordsIndex" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH9_LN12_badWordsIndex" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH9_LN12_badWordsIndex" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN12_badWordsIndex/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH9_LN12_badWordsIndex" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH9_LN12_badWordsIndex" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN13_matrix" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH9_LN13_matrix" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH9_LN13_matrix" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH9_LN13_matrix" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN13_matrix/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH9_LN13_matrix" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH9_LN13_matrix" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN17_messageFilter" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH9_LN17_messageFilter" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH9_LN17_messageFilter" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH9_LN17_messageFilter" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN17_messageFilter/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH9_LN17_messageFilter" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH9_LN17_messageFilter" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN18_passwordStrength" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH9_LN18_passwordStrength" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH9_LN18_passwordStrength" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH9_LN18_passwordStrength" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN18_passwordStrength/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH9_LN18_passwordStrength" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH9_LN18_passwordStrength" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN1_getMessageWithRetries" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH9_LN1_getMessageWithRetries" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH9_LN1_getMessageWithRetries" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH9_LN1_getMessageWithRetries" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN1_getMessageWithRetries/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH9_LN1_getMessageWithRetries" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH9_LN1_getMessageWithRetries" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN2_getMessageWithRetriesForPlan/ (1)" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH9_LN2_getMessageWithRetriesForPlan" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH9_LN2_getMessageWithRetriesForPlan" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN2_getMessageWithRetriesForPlan/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH9_LN2_getMessageWithRetriesForPlan" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH9_LN2_getMessageWithRetriesForPlan" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN6_apiGettingSlow" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH9_LN6_apiGettingSlow" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH9_LN6_apiGettingSlow" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH9_LN6_apiGettingSlow" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH9_LN6_apiGettingSlow/" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/course-activities/CH9_LN6_apiGettingSlow" />
+      <auto_managed_config_id value="$PROJECT_DIR$/course-activities/CH9_LN6_apiGettingSlow" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build CH_9_LN2_getMessageWithRetriesForPlan" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH_9_LN2_getMessageWithRetriesForPlan" />
+      <kind value="PACKAGE" />
+      <package value="CH_9_LN2_getMessageWithRetriesForPlan" />
+      <directory value="$PROJECT_DIR$" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH_9_LN2_getMessageWithRetriesForPlan" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build connections_CH8_LN6" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH8_LN6_connections" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH8_LN6_connections" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH8_LN6_connections" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build fizzbuzz_CH8_LN4" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH8_LN4_fizzbuzz" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH8_LN4_fizzbuzz" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH8_LN4_fizzbuzz" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build github.com/lorenaneiva/CH12_LN10_helloGo" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH12_LN10_helloGo" />
+      <kind value="PACKAGE" />
+      <package value="github.com/lorenaneiva/go-activities/CH12_LN10_helloGo" />
+      <directory value="$PROJECT_DIR$" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH12_LN10_helloGo" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build golang" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH8_LN5_isPrime" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH8_LN5_isPrime" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH8_LN5_isPrime" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build main.go (1)" type="GoApplicationRunConfiguration" factoryName="Go Application" temporary="true" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="FILE" />
+      <directory value="$PROJECT_DIR$" />
+      <filePath value="$PROJECT_DIR$/CH13_LN6_fibonacciSequence/main.go" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build main.go (2)" type="GoApplicationRunConfiguration" factoryName="Go Application" temporary="true" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="FILE" />
+      <directory value="$PROJECT_DIR$" />
+      <filePath value="$PROJECT_DIR$/CH13_logOfMessages/main.go" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build main.go (3)" type="GoApplicationRunConfiguration" factoryName="Go Application" temporary="true" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="FILE" />
+      <directory value="$PROJECT_DIR$" />
+      <filePath value="$PROJECT_DIR$/CH13_LN8_snapshotsBackups/main.go" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build main.go (5)" type="GoApplicationRunConfiguration" factoryName="Go Application" temporary="true" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="FILE" />
+      <directory value="$PROJECT_DIR$" />
+      <filePath value="$PROJECT_DIR$/CH13_LN11_pingPong/main.go" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build main.go" type="GoApplicationRunConfiguration" factoryName="Go Application" temporary="true" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="FILE" />
+      <directory value="$PROJECT_DIR$" />
+      <filePath value="$PROJECT_DIR$/CH13_LN5_countingReports/main.go" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build messageFormatter_CH7_LN16" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH7_LN16_messageFormatter" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH7_LN16_messageFormatter" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH7_LN16_messageFormatter" />
+      <method v="2" />
+    </configuration>
+    <configuration name="go build processNotifications_CH7_LN17" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="go-activities" />
+      <working_directory value="$PROJECT_DIR$/CH7_LN17_processNotifications" />
+      <kind value="DIRECTORY" />
+      <directory value="$PROJECT_DIR$/CH7_LN17_processNotifications" />
+      <auto_managed_config_id value="$PROJECT_DIR$/CH7_LN17_processNotifications" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Go Build.go build main.go (5)" />
+        <item itemvalue="Go Build.go build main.go (3)" />
+        <item itemvalue="Go Build.go build main.go (2)" />
+        <item itemvalue="Go Build.go build main.go (1)" />
+        <item itemvalue="Go Build.go build main.go" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-gosdk-72a9cf600ed8-3dd3895e5e08-org.jetbrains.plugins.go.sharedIndexes.bundled-GO-261.24374.154" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-GO-261.24374.154" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1b0393f0-a283-4151-b633-2e623a669054" name="Changes" comment="" />
+      <created>1780014234282</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780014234282</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VgoModernizerVersionTracker">
+    <upgrades>
+      <map>
+        <entry key="$PROJECT_DIR$/CH11_LN6_nilPointers/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26</version>
+              <timestamp>1780701136437</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH11_LN8_pointerReceiver/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26</version>
+              <timestamp>1780701758410</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH12_LN10_helloGo/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26.3</version>
+              <timestamp>1780761534426</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH12_LN12_myStrings/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26.3</version>
+              <timestamp>1780761516624</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH9_LN10_individualMessageCost/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26</version>
+              <timestamp>1780405974481</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH9_LN11_dayCosts/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26</version>
+              <timestamp>1780406574156</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH9_LN17_messageFilter/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26</version>
+              <timestamp>1780591518839</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH9_LN18_passwordStrength/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26</version>
+              <timestamp>1780593129987</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH9_LN1_getMessageWithRetries/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26</version>
+              <timestamp>1780014259993</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH9_LN2_getMessageWithRetriesForPlan/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26</version>
+              <timestamp>1780086992997</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH9_LN6_apiGettingSlow/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26</version>
+              <timestamp>1780087002852</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH_9_LN2_getMessageWithRetriesForPlan/go.mod">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26</version>
+              <timestamp>1780014272657</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/CH_9_LN2_getMessageWithRetriesForPlan/go.work">
+          <value>
+            <VersionUpgradeInfo>
+              <version>1.26</version>
+              <timestamp>1780014278853</timestamp>
+            </VersionUpgradeInfo>
+          </value>
+        </entry>
+      </map>
+    </upgrades>
+  </component>
+</project>
